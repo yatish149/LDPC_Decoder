@@ -1,8 +1,0 @@
-frame 86: iterations 8, decoded word differs from sent codeword in 43 positions
-frame 1356: iterations 3, decoded word differs from sent codeword in 30 positions
-frame 1660: iterations 3, decoded word differs from sent codeword in 38 positions
-frame 1837: iterations 6, decoded word differs from sent codeword in 30 positions
-frame 2023: iterations 3, decoded word differs from sent codeword in 27 positions
-frame 2066: iterations 2, decoded word differs from sent codeword in 30 positions
-frame 2898: iterations 5, decoded word differs from sent codeword in 37 positions
-7 undetected errors in 3000 frames
