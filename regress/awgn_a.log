@@ -1,0 +1,23 @@
+point 0: L=4 EbN0=0.0 dB max_iter=15  frames=2000  OMS frame errors=1548
+point 1: L=4 EbN0=1.0 dB max_iter=15  frames=2000  OMS frame errors=1217
+point 2: L=4 EbN0=2.0 dB max_iter=15  frames=2000  OMS frame errors=927
+point 3: L=4 EbN0=3.0 dB max_iter=15  frames=2000  OMS frame errors=547
+point 4: L=4 EbN0=4.0 dB max_iter=15  frames=2000  OMS frame errors=323
+point 5: L=4 EbN0=5.0 dB max_iter=15  frames=2000  OMS frame errors=152
+point 6: L=4 EbN0=6.0 dB max_iter=15  frames=3738  OMS frame errors=100
+point 7: L=8 EbN0=0.0 dB max_iter=15  frames=2000  OMS frame errors=1465
+point 8: L=8 EbN0=1.0 dB max_iter=15  frames=2000  OMS frame errors=1096
+point 9: L=8 EbN0=2.0 dB max_iter=15  frames=2000  OMS frame errors=687
+point 10: L=8 EbN0=3.0 dB max_iter=15  frames=2000  OMS frame errors=341
+point 11: L=8 EbN0=4.0 dB max_iter=15  frames=2000  OMS frame errors=141
+point 12: L=8 EbN0=5.0 dB max_iter=15  frames=4491  OMS frame errors=100
+point 13: L=8 EbN0=6.0 dB max_iter=15  frames=18360  OMS frame errors=100
+point 14: L=12 EbN0=0.0 dB max_iter=15  frames=2000  OMS frame errors=1352
+point 15: L=12 EbN0=1.0 dB max_iter=15  frames=2000  OMS frame errors=915
+point 16: L=12 EbN0=2.0 dB max_iter=15  frames=2000  OMS frame errors=492
+point 17: L=12 EbN0=3.0 dB max_iter=15  frames=2000  OMS frame errors=203
+point 18: L=12 EbN0=4.0 dB max_iter=15  frames=3122  OMS frame errors=100
+point 19: L=12 EbN0=5.0 dB max_iter=15  frames=15355  OMS frame errors=100
+point 20: L=12 EbN0=6.0 dB max_iter=15  frames=30000  OMS frame errors=59
+AWGN REGRESSION DONE: 21 points -> regress/awgn_a.csv
+- tb/regress/tb_awgn.sv:108: Verilog $finish
