@@ -1,0 +1,405 @@
+UVM_INFO /tmp/uvm/src/base/uvm_root.svh(476) @ 0: reporter [UVM/RELNOTES] 
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  This implementation of the UVM Library deviates from the 1800.2-2020
+  standard.  See the DEVIATIONS.md file contained in the release
+  for more details.
+
+----------------------------------------------------------------
+Accellera:1800.2:UVM:2020.3.1
+
+All copyright owners for this kit are listed in NOTICE.txt
+All Rights Reserved Worldwide
+----------------------------------------------------------------
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_WARNING /tmp/uvm/src/base/uvm_root.svh(549) @ 0: reporter [NO_DPI_USED] We are thinking of removing support for UVM_NO_DPI.  Please try this test without it and evaluate the impact
+UVM_INFO /tmp/uvm/src/base/uvm_root.svh(552) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO @ 0: reporter [RNTST] Running test ldpc_noisy_test...
+UVM_INFO /tmp/uvm/src/base/uvm_traversal.svh(345) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_WARNING /tmp/uvm/src/base/uvm_traversal.svh(314) @ 0: reporter [NO_VISIT_CHECK] Because UVM_REGEX_NO_DPI is defined, no uvm component name constraints will be checked
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 2565000: uvm_test_top.env.sb [SB] 
+---------------- Frame 1 ----------------
+  INPUT    : info sent = 0d8 (000011011000), noise = NOISE_NONE, bits flipped by noise = 12
+             rows = 32 (rate 12/72), max_iter = 10, algorithm = offset
+             LLRs = [0 0 0 0 -6 -5 1 -3 5 3 -3 11 127 127 127 127 127 127 127 127 -5 2 16 -14 -19 3 6 -3 -5 1 6 2 2 -1 12 0 -12 -5 7 -9 2 12 18 -5 3 8 1 4 8 3 -6 -2 8 -8 4 0 4 1 -2 9 8 -5 12 -10 10 6 -11 -3 9 11 10 10 -7 4 3 0 -2 7 6 3 0 -4 -11 5]
+  DUT      : decoded   = 0d8 (000011011000), parity_ok = 1, iterations = 3
+  EXPECTED : decoded   = 0d8 (000011011000), parity_ok = 1, iterations = 3
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 3555000: uvm_test_top.env.sb [SB] 
+---------------- Frame 2 ----------------
+  INPUT    : info sent = 578 (010101111000), noise = NOISE_NONE, bits flipped by noise = 7
+             rows = 17 (rate 12/42), max_iter = 3, algorithm = normalised
+             LLRs = [0 0 0 0 5 -4 -13 11 -7 1 -9 8 127 127 127 127 127 127 127 127 2 -12 -23 10 3 5 -9 -12 3 12 3 3 0 13 6 -5 11 1 5 -20 -8 4 -15 0 16 0 -7 13 0 1 -6 0 -4 6]
+  DUT      : decoded   = 578 (010101111000), parity_ok = 1, iterations = 2
+  EXPECTED : decoded   = 578 (010101111000), parity_ok = 1, iterations = 2
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 5405000: uvm_test_top.env.sb [SB] 
+---------------- Frame 3 ----------------
+  INPUT    : info sent = 02c (000000101100), noise = NOISE_HIGH, bits flipped by noise = 7
+             rows = 12 (rate 12/32), max_iter = 9, algorithm = offset
+             LLRs = [0 0 0 0 -5 15 12 22 3 14 9 11 127 127 127 127 127 127 127 127 -21 -19 5 -8 11 0 8 -13 18 -19 9 -9 -1 -19 10 13 -2 -8 -12 9 -2 4 -1 -14]
+  DUT      : decoded   = 112 (000100010010), parity_ok = 1, iterations = 6
+  EXPECTED : decoded   = 112 (000100010010), parity_ok = 1, iterations = 6
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : UNDETECTED ERROR (parity_ok = 1 but decoded != sent)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 6385000: uvm_test_top.env.sb [SB] 
+---------------- Frame 4 ----------------
+  INPUT    : info sent = 23e (001000111110), noise = NOISE_HIGH, bits flipped by noise = 5
+             rows = 17 (rate 12/42), max_iter = 10, algorithm = normalised
+             LLRs = [0 0 0 0 -3 -10 16 9 0 -1 8 20 127 127 127 127 127 127 127 127 -4 -16 19 3 29 -3 -10 11 -1 -20 -2 1 -12 -5 -5 -4 -7 -17 2 7 5 13 8 15 -11 1 -8 -2 -13 1 -4 -9 -6 -23]
+  DUT      : decoded   = 23e (001000111110), parity_ok = 1, iterations = 2
+  EXPECTED : decoded   = 23e (001000111110), parity_ok = 1, iterations = 2
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 10255000: uvm_test_top.env.sb [SB] 
+---------------- Frame 5 ----------------
+  INPUT    : info sent = 793 (011110010011), noise = NOISE_NONE, bits flipped by noise = 21
+             rows = 32 (rate 12/72), max_iter = 5, algorithm = normalised
+             LLRs = [0 0 0 0 -4 -1 0 4 -2 7 0 -2 127 127 127 127 127 127 127 127 0 -10 1 -2 9 -21 2 8 8 -3 -1 1 2 6 -9 2 -6 4 5 5 -5 -13 13 0 -9 -5 4 -3 -4 -3 -9 -5 11 8 -6 9 -12 -6 9 -4 2 1 -2 -9 2 8 -3 2 4 2 5 -8 2 -3 -5 -13 8 10 6 9 4 2 1 -1]
+  DUT      : decoded   = 793 (011110010011), parity_ok = 1, iterations = 5
+  EXPECTED : decoded   = 793 (011110010011), parity_ok = 1, iterations = 5
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 13785000: uvm_test_top.env.sb [SB] 
+---------------- Frame 6 ----------------
+  INPUT    : info sent = 31b (001100011011), noise = NOISE_MED, bits flipped by noise = 14
+             rows = 17 (rate 12/42), max_iter = 9, algorithm = offset
+             LLRs = [0 0 0 0 -9 15 -1 -1 -10 6 -12 12 127 127 127 127 127 127 127 127 -3 -10 -10 10 4 -6 1 -22 -4 -13 -11 3 7 -4 -4 22 5 -5 -6 -8 9 8 0 8 8 15 2 -3 2 8 7 3 -14 6]
+  DUT      : decoded   = 555 (010101010101), parity_ok = 0, iterations = 9
+  EXPECTED : decoded   = 555 (010101010101), parity_ok = 0, iterations = 9
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 15615000: uvm_test_top.env.sb [SB] 
+---------------- Frame 7 ----------------
+  INPUT    : info sent = aa4 (101010100100), noise = NOISE_NONE, bits flipped by noise = 8
+             rows = 18 (rate 12/44), max_iter = 4, algorithm = normalised
+             LLRs = [0 0 0 0 -1 -6 2 -12 5 -16 9 0 127 127 127 127 127 127 127 127 -15 0 -10 11 -15 0 2 -12 16 -8 1 6 -1 17 7 2 11 17 -7 -10 18 -2 -1 -14 12 14 -11 -14 -9 1 -4 12 14 5 -7 3]
+  DUT      : decoded   = 2f4 (001011110100), parity_ok = 0, iterations = 4
+  EXPECTED : decoded   = 2f4 (001011110100), parity_ok = 0, iterations = 4
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 22815000: uvm_test_top.env.sb [SB] 
+---------------- Frame 8 ----------------
+  INPUT    : info sent = 1f7 (000111110111), noise = NOISE_LOW, bits flipped by noise = 27
+             rows = 27 (rate 12/62), max_iter = 12, algorithm = normalised
+             LLRs = [0 0 0 0 3 -6 -1 -9 2 -1 8 -1 127 127 127 127 127 127 127 127 4 2 -16 1 -7 1 1 0 6 6 2 -7 4 -10 3 4 -5 -4 -1 7 -1 -3 5 16 -3 -3 -10 4 2 -4 -9 6 14 -1 4 -4 3 2 -1 3 -1 1 -6 6 -3 -3 0 14 1 -9 -7 0 2 0]
+  DUT      : decoded   = fb2 (111110110010), parity_ok = 0, iterations = 12
+  EXPECTED : decoded   = fb2 (111110110010), parity_ok = 0, iterations = 12
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 27125000: uvm_test_top.env.sb [SB] 
+---------------- Frame 9 ----------------
+  INPUT    : info sent = 733 (011100110011), noise = NOISE_NONE, bits flipped by noise = 10
+             rows = 16 (rate 12/40), max_iter = 12, algorithm = offset
+             LLRs = [0 0 0 0 -3 -17 14 -5 -6 -5 -17 -3 127 127 127 127 127 127 127 127 -11 -7 0 1 -1 11 8 3 2 -4 -1 5 0 -1 -10 -23 20 -8 6 6 2 -3 1 8 -8 -17 -8 8 -17 13 -3 -4]
+  DUT      : decoded   = fb0 (111110110000), parity_ok = 0, iterations = 12
+  EXPECTED : decoded   = fb0 (111110110000), parity_ok = 0, iterations = 12
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 28625000: uvm_test_top.env.sb [SB] 
+---------------- Frame 10 ----------------
+  INPUT    : info sent = 568 (010101101000), noise = NOISE_LOW, bits flipped by noise = 9
+             rows = 18 (rate 12/44), max_iter = 7, algorithm = normalised
+             LLRs = [0 0 0 0 6 2 -9 6 -11 11 -18 -4 127 127 127 127 127 127 127 127 -4 -7 23 8 -4 14 -13 -4 17 -19 2 14 -11 1 -12 -4 -11 -10 3 -2 -3 -4 10 -13 -7 -3 4 11 -7 6 -11 7 7 6 -4 -4]
+  DUT      : decoded   = 568 (010101101000), parity_ok = 1, iterations = 3
+  EXPECTED : decoded   = 568 (010101101000), parity_ok = 1, iterations = 3
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 31485000: uvm_test_top.env.sb [SB] 
+---------------- Frame 11 ----------------
+  INPUT    : info sent = 305 (001100000101), noise = NOISE_MED, bits flipped by noise = 11
+             rows = 24 (rate 12/56), max_iter = 8, algorithm = normalised
+             LLRs = [0 0 0 0 3 15 2 4 -12 -10 16 3 127 127 127 127 127 127 127 127 -12 -1 -12 -2 7 -2 -12 -2 -6 4 -2 7 -1 1 14 3 3 -6 0 -5 2 9 1 -7 -7 4 7 -2 2 6 4 9 -5 -2 -2 -4 -19 -1 11 5 -7 4 -3 -1 -12 8 11 0]
+  DUT      : decoded   = 305 (001100000101), parity_ok = 1, iterations = 5
+  EXPECTED : decoded   = 305 (001100000101), parity_ok = 1, iterations = 5
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 38935000: uvm_test_top.env.sb [SB] 
+---------------- Frame 12 ----------------
+  INPUT    : info sent = ab0 (101010110000), noise = NOISE_MED, bits flipped by noise = 24
+             rows = 37 (rate 12/82), max_iter = 9, algorithm = normalised
+             LLRs = [0 0 0 0 1 -8 5 -11 10 -8 4 -4 127 127 127 127 127 127 127 127 4 -1 -8 -5 -10 -1 -6 0 -3 -5 10 -3 -3 -7 7 4 -5 4 0 -5 2 3 -5 -8 8 9 8 -10 -2 -1 1 5 -3 -6 5 3 8 -2 15 0 -7 2 6 1 -5 -1 -5 8 -4 -2 2 -1 4 -10 10 3 3 -3 -1 -2 -1 -3 0 -1 -2 10 0 -4 -1 8 1 -4 2 -6]
+  DUT      : decoded   = aad (101010101101), parity_ok = 0, iterations = 9
+  EXPECTED : decoded   = aad (101010101101), parity_ok = 0, iterations = 9
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 40995000: uvm_test_top.env.sb [SB] 
+---------------- Frame 13 ----------------
+  INPUT    : info sent = a95 (101010010101), noise = NOISE_NONE, bits flipped by noise = 14
+             rows = 33 (rate 12/74), max_iter = 5, algorithm = normalised
+             LLRs = [0 0 0 0 -5 13 2 1 2 -5 2 -5 127 127 127 127 127 127 127 127 3 3 -6 -6 -7 -11 3 -9 16 -3 -1 9 -5 -11 4 7 -2 -3 -3 0 2 3 6 -5 7 -5 3 4 -12 2 -9 -1 2 -8 -9 1 -1 7 1 -8 1 -12 -8 6 5 4 -6 2 2 -5 -7 -4 -4 1 -5 15 6 -6 -8 1 6 10 -8 6 2 6]
+  DUT      : decoded   = a95 (101010010101), parity_ok = 1, iterations = 2
+  EXPECTED : decoded   = a95 (101010010101), parity_ok = 1, iterations = 2
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 41525000: uvm_test_top.env.sb [SB] 
+---------------- Frame 14 ----------------
+  INPUT    : info sent = 602 (011000000010), noise = NOISE_LOW, bits flipped by noise = 1
+             rows = 12 (rate 12/32), max_iter = 9, algorithm = offset
+             LLRs = [0 0 0 0 18 25 25 16 18 -6 -11 7 127 127 127 127 127 127 127 127 -34 -13 17 -31 20 32 15 41 14 5 -33 34 23 -12 -28 -17 36 4 15 -22 -15 39 -16 32]
+  DUT      : decoded   = 602 (011000000010), parity_ok = 1, iterations = 1
+  EXPECTED : decoded   = 602 (011000000010), parity_ok = 1, iterations = 1
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 44185000: uvm_test_top.env.sb [SB] 
+---------------- Frame 15 ----------------
+  INPUT    : info sent = 855 (100001010101), noise = NOISE_LOW, bits flipped by noise = 19
+             rows = 36 (rate 12/80), max_iter = 5, algorithm = offset
+             LLRs = [0 0 0 0 -4 10 -8 -1 10 -1 0 -6 127 127 127 127 127 127 127 127 -10 -1 -4 -1 -7 -6 0 -5 -1 5 5 4 -7 2 8 -5 5 -2 4 -2 12 5 8 3 -8 5 2 3 -8 -2 9 -7 6 2 1 3 1 12 -2 4 3 -6 4 -1 2 6 0 0 -4 -11 2 -9 11 -7 3 -2 1 -1 -5 8 -4 12 3 -5 5 5 -4 -5 -10 3 2 -6]
+  DUT      : decoded   = 855 (100001010101), parity_ok = 1, iterations = 3
+  EXPECTED : decoded   = 855 (100001010101), parity_ok = 1, iterations = 3
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 46935000: uvm_test_top.env.sb [SB] 
+---------------- Frame 16 ----------------
+  INPUT    : info sent = e45 (111001000101), noise = NOISE_NONE, bits flipped by noise = 17
+             rows = 34 (rate 12/76), max_iter = 14, algorithm = offset
+             LLRs = [0 0 0 0 11 2 0 4 6 -8 1 5 127 127 127 127 127 127 127 127 13 8 -1 11 8 6 14 -3 4 4 -11 9 -7 1 -2 -6 8 8 0 6 7 1 6 -5 -4 -2 1 -11 3 6 7 9 -9 -15 -1 -2 -7 5 3 -6 -2 6 3 1 -10 5 -5 -2 -7 5 -2 -7 12 -5 -2 0 1 -4 0 0 -2 4 -10 2 4 -2 0 2]
+  DUT      : decoded   = e45 (111001000101), parity_ok = 1, iterations = 3
+  EXPECTED : decoded   = e45 (111001000101), parity_ok = 1, iterations = 3
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 48245000: uvm_test_top.env.sb [SB] 
+---------------- Frame 17 ----------------
+  INPUT    : info sent = 7ba (011110111010), noise = NOISE_LOW, bits flipped by noise = 6
+             rows = 16 (rate 12/40), max_iter = 5, algorithm = normalised
+             LLRs = [0 0 0 0 -7 -15 5 -15 -8 -5 -15 5 127 127 127 127 127 127 127 127 -3 -1 17 5 2 -2 -8 -7 -7 11 -9 7 6 26 -6 7 10 -9 -8 -5 9 3 8 -19 -5 7 0 2 -7 -8 -7 -8]
+  DUT      : decoded   = 7ba (011110111010), parity_ok = 1, iterations = 3
+  EXPECTED : decoded   = 7ba (011110111010), parity_ok = 1, iterations = 3
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 49035000: uvm_test_top.env.sb [SB] 
+---------------- Frame 18 ----------------
+  INPUT    : info sent = 0ef (000011101111), noise = NOISE_NONE, bits flipped by noise = 2
+             rows = 12 (rate 12/32), max_iter = 10, algorithm = normalised
+             LLRs = [0 0 0 0 6 3 -19 -7 6 7 7 8 127 127 127 127 127 127 127 127 -14 -7 4 -4 7 -11 8 -21 -7 0 -12 6 15 20 27 4 19 -2 -17 0 16 3 -18 7]
+  DUT      : decoded   = 0ef (000011101111), parity_ok = 1, iterations = 2
+  EXPECTED : decoded   = 0ef (000011101111), parity_ok = 1, iterations = 2
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 51435000: uvm_test_top.env.sb [SB] 
+---------------- Frame 19 ----------------
+  INPUT    : info sent = b95 (101110010101), noise = NOISE_LOW, bits flipped by noise = 3
+             rows = 13 (rate 12/34), max_iter = 8, algorithm = normalised
+             LLRs = [0 0 0 0 -7 5 13 -16 -13 -11 6 -7 127 127 127 127 127 127 127 127 -15 0 5 -2 7 3 1 -4 10 -6 -12 -4 6 6 12 -19 20 14 -4 -5 3 2 8 -5 -5 2]
+  DUT      : decoded   = b9f (101110011111), parity_ok = 0, iterations = 8
+  EXPECTED : decoded   = b9f (101110011111), parity_ok = 0, iterations = 8
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 53895000: uvm_test_top.env.sb [SB] 
+---------------- Frame 20 ----------------
+  INPUT    : info sent = 8de (100011011110), noise = NOISE_NONE, bits flipped by noise = 23
+             rows = 42 (rate 12/92), max_iter = 2, algorithm = normalised
+             LLRs = [0 0 0 0 -9 0 -5 2 7 9 2 0 127 127 127 127 127 127 127 127 -8 -4 2 10 5 -4 -10 1 -2 -1 4 -3 7 -1 -4 -3 -1 -8 -6 -2 7 -3 4 2 -5 3 7 -1 3 -2 1 7 9 3 3 -5 -6 -4 -7 1 1 6 -8 -2 4 8 3 -3 2 3 5 -7 -4 -3 11 3 5 6 13 -4 0 1 -1 6 9 -10 -2 0 -8 5 -1 2 -1 -8 3 -1 1 3 -9 -3 7 2 -3 -10]
+  DUT      : decoded   = 0de (000011011110), parity_ok = 0, iterations = 2
+  EXPECTED : decoded   = 0de (000011011110), parity_ok = 0, iterations = 2
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 58625000: uvm_test_top.env.sb [SB] 
+---------------- Frame 21 ----------------
+  INPUT    : info sent = 313 (001100010011), noise = NOISE_HIGH, bits flipped by noise = 25
+             rows = 34 (rate 12/76), max_iter = 6, algorithm = normalised
+             LLRs = [0 0 0 0 -4 0 10 -4 5 -3 0 2 127 127 127 127 127 127 127 127 -2 -4 7 5 8 -4 0 3 -1 -7 8 -6 -1 4 -4 1 -2 6 -7 -6 -8 -2 2 13 -2 6 -14 0 3 -2 -1 -5 2 -4 6 6 0 -4 -4 -1 0 -8 -5 7 9 -1 6 -6 0 3 -3 -3 1 -10 1 -3 4 2 -3 6 -3 5 -6 4 4 2 3 5]
+  DUT      : decoded   = 683 (011010000011), parity_ok = 0, iterations = 6
+  EXPECTED : decoded   = 683 (011010000011), parity_ok = 0, iterations = 6
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 61775000: uvm_test_top.env.sb [SB] 
+---------------- Frame 22 ----------------
+  INPUT    : info sent = e84 (111010000100), noise = NOISE_NONE, bits flipped by noise = 30
+             rows = 40 (rate 12/88), max_iter = 13, algorithm = normalised
+             LLRs = [0 0 0 0 4 6 -6 -3 7 2 -3 -4 127 127 127 127 127 127 127 127 7 -3 5 -5 1 -5 -2 1 2 6 6 9 0 -5 -1 -10 4 -4 1 -10 5 2 9 -5 -2 1 0 -5 1 -2 1 7 2 1 1 -7 -5 5 5 -5 0 -3 5 -8 5 -5 4 -2 3 6 -3 1 6 -2 1 0 6 -2 1 -5 -10 1 3 -3 -5 -1 -4 8 -1 -9 -2 2 6 9 -1 3 -14 8 -2 0]
+  DUT      : decoded   = e84 (111010000100), parity_ok = 1, iterations = 3
+  EXPECTED : decoded   = e84 (111010000100), parity_ok = 1, iterations = 3
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 66565000: uvm_test_top.env.sb [SB] 
+---------------- Frame 23 ----------------
+  INPUT    : info sent = e8c (111010001100), noise = NOISE_LOW, bits flipped by noise = 10
+             rows = 18 (rate 12/44), max_iter = 12, algorithm = offset
+             LLRs = [0 0 0 0 -4 20 0 6 3 -9 0 4 127 127 127 127 127 127 127 127 2 3 -11 3 -3 13 -1 -5 4 4 10 0 14 -3 11 8 12 -2 -11 1 -12 0 2 -4 -3 -2 -12 -3 -9 -10 7 -9 -2 5 7 5]
+  DUT      : decoded   = 214 (001000010100), parity_ok = 0, iterations = 12
+  EXPECTED : decoded   = 214 (001000010100), parity_ok = 0, iterations = 12
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 68505000: uvm_test_top.env.sb [SB] 
+---------------- Frame 24 ----------------
+  INPUT    : info sent = 992 (100110010010), noise = NOISE_HIGH, bits flipped by noise = 7
+             rows = 18 (rate 12/44), max_iter = 5, algorithm = normalised
+             LLRs = [0 0 0 0 -9 0 5 -5 -2 13 2 0 127 127 127 127 127 127 127 127 -14 5 6 7 -10 -11 -14 6 -3 -11 6 4 8 -4 -16 14 -9 11 -9 9 -22 15 14 -8 8 11 2 -14 3 2 14 0 3 11 7 -3]
+  DUT      : decoded   = 992 (100110010010), parity_ok = 1, iterations = 4
+  EXPECTED : decoded   = 992 (100110010010), parity_ok = 1, iterations = 4
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 78135000: uvm_test_top.env.sb [SB] 
+---------------- Frame 25 ----------------
+  INPUT    : info sent = 93c (100100111100), noise = NOISE_NONE, bits flipped by noise = 26
+             rows = 40 (rate 12/88), max_iter = 11, algorithm = offset
+             LLRs = [0 0 0 0 -7 1 2 -7 0 -7 7 -4 127 127 127 127 127 127 127 127 -3 -6 -14 2 0 -1 7 0 -5 -1 -1 -3 -6 -9 10 -3 3 13 -9 9 4 -6 5 -3 8 -11 0 2 -1 -10 3 4 3 10 8 -2 -2 5 -7 2 -2 -3 1 5 -4 3 5 -11 -6 1 2 -2 -8 -5 4 -8 -9 -7 0 -2 3 2 10 8 -4 2 6 3 -9 9 1 -9 -7 -3 -3 -2 2 -4 11 -15]
+  DUT      : decoded   = 7b8 (011110111000), parity_ok = 0, iterations = 11
+  EXPECTED : decoded   = 7b8 (011110111000), parity_ok = 0, iterations = 11
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 86485000: uvm_test_top.env.sb [SB] 
+---------------- Frame 26 ----------------
+  INPUT    : info sent = 2e2 (001011100010), noise = NOISE_NONE, bits flipped by noise = 24
+             rows = 32 (rate 12/72), max_iter = 12, algorithm = offset
+             LLRs = [0 0 0 0 8 -5 2 1 5 4 -5 10 127 127 127 127 127 127 127 127 -1 -3 -3 -1 6 3 3 -16 6 1 2 8 -1 3 9 6 -8 -9 -2 -1 6 7 8 -10 -1 5 5 2 0 -3 -7 11 -6 -7 -11 -6 -8 -7 1 -3 4 -2 -10 -3 2 3 8 -4 2 8 3 -6 1 1 2 -3 0 3 -3 6 -10 9 0 -8]
+  DUT      : decoded   = 662 (011001100010), parity_ok = 0, iterations = 12
+  EXPECTED : decoded   = 662 (011001100010), parity_ok = 0, iterations = 12
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 88815000: uvm_test_top.env.sb [SB] 
+---------------- Frame 27 ----------------
+  INPUT    : info sent = 00b (000000001011), noise = NOISE_LOW, bits flipped by noise = 20
+             rows = 30 (rate 12/68), max_iter = 10, algorithm = normalised
+             LLRs = [0 0 0 0 6 7 1 14 -1 2 -3 0 127 127 127 127 127 127 127 127 1 7 -10 -3 10 -1 -8 -2 2 2 11 -1 1 7 -9 -2 -11 -4 4 1 6 -3 12 -2 8 4 7 2 -13 11 7 -5 6 0 -9 8 0 -6 -1 -1 0 5 -2 5 -1 1 -21 7 5 -5 -5 -8 -1 -8 -10 -4 7 0 -16 -5]
+  DUT      : decoded   = 00b (000000001011), parity_ok = 1, iterations = 3
+  EXPECTED : decoded   = 00b (000000001011), parity_ok = 1, iterations = 3
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 93765000: uvm_test_top.env.sb [SB] 
+---------------- Frame 28 ----------------
+  INPUT    : info sent = 042 (000001000010), noise = NOISE_NONE, bits flipped by noise = 16
+             rows = 25 (rate 12/58), max_iter = 9, algorithm = normalised
+             LLRs = [0 0 0 0 6 -1 -15 4 0 2 2 -2 127 127 127 127 127 127 127 127 -7 1 2 -2 -2 9 5 0 -4 -9 -16 8 -1 -1 -1 -1 7 0 5 2 3 3 -2 -6 0 -7 -2 7 12 3 0 9 -2 13 2 6 6 -3 -2 0 -8 7 4 -6 3 7 -11 -11 -7 10]
+  DUT      : decoded   = 244 (001001000100), parity_ok = 0, iterations = 9
+  EXPECTED : decoded   = 244 (001001000100), parity_ok = 0, iterations = 9
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 95535000: uvm_test_top.env.sb [SB] 
+---------------- Frame 29 ----------------
+  INPUT    : info sent = fa5 (111110100101), noise = NOISE_HIGH, bits flipped by noise = 9
+             rows = 18 (rate 12/44), max_iter = 7, algorithm = normalised
+             LLRs = [0 0 0 0 5 -1 9 -6 0 -21 -5 -1 127 127 127 127 127 127 127 127 -4 -2 10 -4 4 -8 2 11 13 -13 3 -17 -12 -1 -1 9 0 -1 -1 1 0 4 -11 -11 5 -3 0 3 13 -3 9 -5 8 1 19 -1]
+  DUT      : decoded   = fa5 (111110100101), parity_ok = 1, iterations = 4
+  EXPECTED : decoded   = fa5 (111110100101), parity_ok = 1, iterations = 4
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : RECOVERED (decoded == sent, parity_ok = 1)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(97) @ 102665000: uvm_test_top.env.sb [SB] 
+---------------- Frame 30 ----------------
+  INPUT    : info sent = 7a5 (011110100101), noise = NOISE_NONE, bits flipped by noise = 22
+             rows = 32 (rate 12/72), max_iter = 10, algorithm = offset
+             LLRs = [0 0 0 0 4 -3 10 4 -6 -13 -13 14 127 127 127 127 127 127 127 127 0 0 -10 9 -3 3 -4 5 5 9 -6 -3 11 -7 -6 1 2 0 3 -5 7 -3 5 0 5 1 -7 -1 -2 -4 1 3 5 -1 1 6 -4 4 -5 9 0 3 -9 6 9 9 9 -4 9 -4 4 3 -2 -4 -5 3 5 -7 -3 3 -1 5 1 -1]
+  DUT      : decoded   = 7a5 (011110100101), parity_ok = 0, iterations = 10
+  EXPECTED : decoded   = 7a5 (011110100101), parity_ok = 0, iterations = 10
+  RESULT   : MATCH   (RTL vs reference model)
+  OUTCOME  : DETECTED FAILURE (parity_ok = 0)
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(125) @ 102860000: uvm_test_top.env.sb [SB] 
+================ SUMMARY ================
+  frames              : 30
+  RTL vs reference model
+    MATCH             : 30
+    MISMATCH          : 0
+  Decoding outcome vs bits sent
+    recovered         : 16
+    detected failure  : 13   (parity_ok = 0; of these, info bits still right: 1)
+    undetected error  : 1   (valid codeword, but not the one sent)
+  stopped early       : 16
+  average iterations  : 5.67
+  per code rate       :
+    rows 12 (rate 12/32) :   3 frames,   2 decoded == sent
+    rows 13 (rate 12/34) :   1 frames,   0 decoded == sent
+    rows 16 (rate 12/40) :   2 frames,   1 decoded == sent
+    rows 17 (rate 12/42) :   3 frames,   2 decoded == sent
+    rows 18 (rate 12/44) :   5 frames,   3 decoded == sent
+    rows 24 (rate 12/56) :   1 frames,   1 decoded == sent
+    rows 25 (rate 12/58) :   1 frames,   0 decoded == sent
+    rows 27 (rate 12/62) :   1 frames,   0 decoded == sent
+    rows 30 (rate 12/68) :   1 frames,   1 decoded == sent
+    rows 32 (rate 12/72) :   4 frames,   3 decoded == sent
+    rows 33 (rate 12/74) :   1 frames,   1 decoded == sent
+    rows 34 (rate 12/76) :   2 frames,   1 decoded == sent
+    rows 36 (rate 12/80) :   1 frames,   1 decoded == sent
+    rows 37 (rate 12/82) :   1 frames,   0 decoded == sent
+    rows 40 (rate 12/88) :   2 frames,   1 decoded == sent
+    rows 42 (rate 12/92) :   1 frames,   0 decoded == sent
+=========================================
+UVM_INFO tb/uvm/ldpc_scoreboard.svh(127) @ 102860000: uvm_test_top.env.sb [COV] 
+functional coverage (bin counters): 43 / 58 bins hit = 74.1 %
+COVBIN layers=4 0
+COVBIN layers=5-8 0
+COVBIN layers=9-12 3
+COVBIN layers=13-24 12
+COVBIN layers=25-41 14
+COVBIN layers=42 1
+COVBIN limit=0 0
+COVBIN limit=1-4 3
+COVBIN limit=5-10 20
+COVBIN limit=11-15 7
+COVBIN alg=offset 11
+COVBIN alg=normalised 19
+COVBIN noise=none 14
+COVBIN noise=low 8
+COVBIN noise=med 3
+COVBIN noise=high 5
+COVBIN iters=1 1
+COVBIN iters=2-4 15
+COVBIN iters=5-10 9
+COVBIN iters=11-15 5
+COVBIN outcome=recovered 16
+COVBIN outcome=detected_fail 13
+COVBIN outcome=undetected_err 1
+COVBIN gap=0 5
+COVBIN gap=10 2
+COVBIN gap=30 23
+COVBIN alg_x_noise=offset/none 6
+COVBIN alg_x_noise=offset/low 3
+COVBIN alg_x_noise=offset/med 1
+COVBIN alg_x_noise=offset/high 1
+COVBIN alg_x_noise=normalised/none 8
+COVBIN alg_x_noise=normalised/low 5
+COVBIN alg_x_noise=normalised/med 2
+COVBIN alg_x_noise=normalised/high 4
+COVBIN layers_x_noise=4/none 0
+COVBIN layers_x_noise=4/low 0
+COVBIN layers_x_noise=4/med 0
+COVBIN layers_x_noise=4/high 0
+COVBIN layers_x_noise=5-8/none 0
+COVBIN layers_x_noise=5-8/low 0
+COVBIN layers_x_noise=5-8/med 0
+COVBIN layers_x_noise=5-8/high 0
+COVBIN layers_x_noise=9-12/none 1
+COVBIN layers_x_noise=9-12/low 1
+COVBIN layers_x_noise=9-12/med 0
+COVBIN layers_x_noise=9-12/high 1
+COVBIN layers_x_noise=13-24/none 3
+COVBIN layers_x_noise=13-24/low 4
+COVBIN layers_x_noise=13-24/med 2
+COVBIN layers_x_noise=13-24/high 3
+COVBIN layers_x_noise=25-41/none 9
+COVBIN layers_x_noise=25-41/low 3
+COVBIN layers_x_noise=25-41/med 1
+COVBIN layers_x_noise=25-41/high 1
+COVBIN layers_x_noise=42/none 1
+COVBIN layers_x_noise=42/low 0
+COVBIN layers_x_noise=42/med 0
+COVBIN layers_x_noise=42/high 0
+UVM_INFO tb/uvm/ldpc_tests.svh(50) @ 102860000: uvm_test_top [TEST] *** TEST PASSED ***
+UVM_INFO /tmp/uvm/src/base/uvm_report_server.svh(1009) @ 102860000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   37
+UVM_WARNING :    2
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[COV]     1
+[NO_DPI_TSTNAME]     1
+[NO_DPI_USED]     1
+[NO_VISIT_CHECK]     1
+[RNTST]     1
+[SB]    31
+[TEST]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+- /tmp/uvm/src/base/uvm_root.svh:633: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 103us; walltime 0.515 s; speed 650.428 us/s
+- Verilator: cpu 0.158 s on 1 threads; allocated 26 MB
